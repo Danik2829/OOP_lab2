@@ -1,0 +1,11 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace lab2.Shapes
+{
+    public interface IShape
+    {
+       string Name { get; }
+    }
+}
