@@ -13,6 +13,8 @@ namespace lab2.Factories
         string Name { get; }
 
         IShape Create(params int[] values);
+
+        IShape CreateFromMouse(Point start, Point end);
         int RequiredParametersCount { get; }
         string ParametersHint { get; }
     }

@@ -18,5 +18,10 @@ namespace lab2.Factories
         {
             return new LineShape(values[0], values[1], values[2], values[3]);
         }
+
+        public IShape CreateFromMouse(Point start, Point end)
+        {
+            return new LineShape(start.X, start.Y, end.X, end.Y);
+        }
     }
 }

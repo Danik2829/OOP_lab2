@@ -18,5 +18,15 @@ namespace lab2.Factories
         {
             return new RectangleShape(values[0], values[1], values[2], values[3]);
         }
+
+        public IShape CreateFromMouse(Point start, Point end)
+        {
+            int left = Math.Min(start.X, end.X);
+            int top = Math.Min(start.Y, end.Y);
+            int width = Math.Abs(end.X - start.X);
+            int height = Math.Abs(end.Y - start.Y);
+
+            return new RectangleShape(left, top, width, height);
+        }
     }
 }

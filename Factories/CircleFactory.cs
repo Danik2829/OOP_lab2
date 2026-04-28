@@ -18,5 +18,17 @@ namespace lab2.Factories
         {
             return new CircleShape(values[0], values[1], values[2]);
         }
+
+        public IShape CreateFromMouse(Point start, Point end)
+        {
+            int left = Math.Min(start.X, end.X);
+            int top = Math.Min(start.Y, end.Y);
+            int width = Math.Abs(end.X - start.X);
+            int height = Math.Abs(end.Y - start.Y);
+
+            int radius = Math.Min(width, height) / 2;
+
+            return new CircleShape(left + radius, top + radius, radius);
+        }
     }
 }
